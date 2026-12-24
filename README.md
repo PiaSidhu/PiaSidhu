@@ -15,8 +15,7 @@ I've spent 9+ years testing banking, wealth and capital-markets platforms, cover
 |---|---|---|
 | [LLM Banking Chatbot Tests](https://github.com/PiaSidhu/llm-banking-chatbot-tests) | A banking chatbot over 30 test cases covering facts, unknown questions, false claims, prompt injection and prompt leaks, with guardrails and a defect log | Python, PyTest, Ollama, DeepEval |
 | [REST API Test Framework](https://github.com/PiaSidhu/api-test-suite-pytest) | A REST API suite with fixtures and parametrized tests | Python, PyTest, requests |
-| RAG Document Assistant Tests *(in progress)* | Whether an assistant's answers about fund factsheets come from the documents or are made up | Python, ChromaDB, Ollama, RAGAS |
-
+| [RAG Wealth Assistant Tests](https://github.com/PiaSidhu/rag-wealth-assistant-tests) | A RAG assistant that answers from fund factsheets, with 18 checks on grounding, false claims, refusals and retrieval; 3 defects found and fixed, including a wrong exit fee caused by chunking | Python, PyTest, ChromaDB, Ollama |
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/priya-chaudhry) · Dubai, UAE
