@@ -1,16 +1,14 @@
-## Hi there 👋
-
-<!--
-**PiaSidhu/PiaSidhu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi, I'm Priya Chaudhry 👋
+QA Automation Engineer | AI & LLM Testing | BFSI Quality
+I've spent 9+ years testing banking, wealth and capital-markets platforms, covering functional, automation, API and integration testing. I now also test AI systems: checking whether LLM answers are correct, grounded and safe.
+🏦 Domain: wealth & asset management, capital markets, payments, treasury and FX
+🧪 Testing: Playwright, Selenium, Appium, PyTest, Postman, REST APIs, SQL
+🤖 AI testing: LLM evaluation, hallucination and grounding checks, prompt-injection tests, DeepEval, local LLMs with Ollama
+🎓 Artificial Intelligence Engineer Master's Program, Simplilearn in collaboration with IBM (2026)
+Projects
+Project	What it tests	Tools
+LLM Banking Chatbot Tests	A banking chatbot over 30 test cases covering facts, unknown questions, false claims, prompt injection and prompt leaks, with guardrails and a defect log	Python, PyTest, Ollama, DeepEval
+REST API Test Framework	A REST API suite with fixtures and parametrized tests	Python, PyTest, requests
+RAG Document Assistant Tests (in progress)	Whether an assistant's answers about fund factsheets come from the documents or are made up	Python, ChromaDB, Ollama, RAGAS
+Contact
+LinkedIn · Dubai, UAE
